@@ -24,6 +24,18 @@ Because Toolbox-Reader is so sloooooowwww when it loads every components yaml fi
 
 When calling `$ yo toolbox`, you will be hable to define your own structure by simply choosing your type separated by “<” character. For example `blocks<sections<containers`. Learn more on the [documentation](http://frontend.github.io/toolbox/new-project/new-project.html).
 
+If you refactor an existing project, you can also add a new parameter in your `.yo-rc.json` : 
+
+```json
+{
+  "generator-toolbox": {
+    "promptValues": {
+      "atomic": "blocks<sections<views", ← 
+    }
+  }
+}
+```
+
 With that fresh project, or if you refactor your current project structure, you will be hable to still create new components or variants using :
 
 ```
