@@ -4,6 +4,20 @@
 
 ***
 
+## Update notifications
+
+Because **it's always safer to keep your Toolbox's modules updated**, you will now see some notification in the styleguide or in the terminal you notify you about some great new versions.
+
+It happens from :
+```
+"generator-toolbox": ">=2.1.0"
+"toolbox-utils": ">=1.4.0"
+```
+
+## Better performances
+
+Because with Toolbox-Reader is so sloooooowwww to load every components yaml files, from `toolbox-utils >=1.4.0`, **the data provided to the reader are now optimized** to reduce significantly the first load of you styleguide.
+
 ## Flexible components hierarchy
 
 **Atomic design is great**, but sometimes you will need a more custom component organisation and because of it, **Toolbox now let you choose what hierarchy** you want to use from the generation.
