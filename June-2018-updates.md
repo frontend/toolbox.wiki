@@ -6,7 +6,7 @@
 
 ## Update notifications
 
-Because **it's always safer to keep your Toolbox's modules updated**, you will now see some notification in the styleguide or in the terminal you notify you about some great new versions.
+Because **it's always safer to keep your Toolbox's modules updated**, you will now see some notification in the styleguide or in the terminal to notify you about some great new versions.
 
 It happens from :
 ```
