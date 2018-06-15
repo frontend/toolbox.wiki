@@ -96,3 +96,7 @@ It will create for you a **`dist/frontend` Git branch** and also a clean way to 
 
 Learn more on how to do it on the [publishing documentation](http://frontend.github.io/toolbox/publishing.html).
 
+## IE fixes
+
+Toolbox looks finally less broken on IE with better styles and a better polyfill requirements.
+
