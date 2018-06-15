@@ -16,7 +16,7 @@ It happens from :
 
 ## Better performances
 
-Because with Toolbox-Reader is so sloooooowwww to load every components yaml files, from `toolbox-utils >=1.4.0`, **the data provided to the reader are now optimized** to reduce significantly the first load of you styleguide.
+Because Toolbox-Reader is so sloooooowwww to load every components yaml files, from `toolbox-utils >=1.4.0`, **the data provided to the reader are now optimized** to reduce significantly the first load of you styleguide.
 
 ## Flexible components hierarchy
 
